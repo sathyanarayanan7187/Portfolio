@@ -85,3 +85,54 @@ function mOut(){
     prdefaultimg.style.display="block";
 }
 
+//certification scroll
+
+// const carousel = document.getElementById("cert-container");
+// const left = document.getElementById("left");
+// const right = document.getElementById("right");
+// left.addEventListener('click',(e)=>{
+//     previousCertificate();
+// })
+// right.addEventListener("onclick",(e)=>{
+//     nextCertificate();
+// })
+
+// function nextCertificate() {
+//     carousel.scrollBy({
+//         left: carousel.clientWidth,
+//         behavior: "smooth"
+//     });
+// }
+
+// function previousCertificate() {
+//     carousel.scrollBy({
+//         left: -carousel.clientWidth,
+//         behavior: "smooth"
+//     });
+// }
+
+
+
+// Certification scroll
+
+const carousel = document.getElementById("cert-container");
+const left = document.getElementById("left");
+const right = document.getElementById("right");
+
+left.addEventListener("click", previousCertificate);
+right.addEventListener("click", nextCertificate);
+
+function nextCertificate() {
+    carousel.scrollBy({
+        left: carousel.clientWidth,
+        behavior: "smooth"
+    });
+}
+
+function previousCertificate() {
+    carousel.scrollBy({
+        left: -carousel.clientWidth,
+        behavior: "smooth"
+    });
+}
+
