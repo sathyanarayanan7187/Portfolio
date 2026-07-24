@@ -59,7 +59,7 @@ nav li{
     font-size: 20px;
 }
 
-nav a{
+a{
   color: inherit;            /* Inherit color from the parent element */
   text-decoration: none;     /* Remove the default underline */
   background-color: transparent; /* Remove background fill (mostly for old WebKit) */
@@ -451,4 +451,73 @@ nav a{
 #left:hover,
 #right:hover {
     transform: scale(1.2);
+}
+
+
+/* contact styles */
+#contact-form {
+    color: white;
+    width: 50%;
+    background-color: #0d1224;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+table, tr, td{
+    color: white;
+}
+
+#contact-form input,
+#contact-form textarea, table, tr, td {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+#contact-form input,
+#contact-form textarea {
+    outline: none;
+    background-color: #10172d;
+    border: solid 1px white;
+    color: white;
+    padding: 10px;
+    
+}
+
+
+#contact-form textarea {
+    height: 150px;
+    resize: vertical;
+}
+
+#send-btn{
+    padding: 10px;
+    display: block;
+    text-align: center;
+    align-self: center;
+    border-radius: 10px;
+    background-color: #AD3FD8;
+    color: white;
+}
+
+#contact-details{
+    font-size: 20px;
+}
+
+#contact-details img{
+    width: 40px;
+}
+
+.con-d-holder{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 10px;
+}
+
+#contact-overall{
+    display: flex;
+    align-items: center;
+    gap: 100px;
+    margin-bottom: 100px;
 }
