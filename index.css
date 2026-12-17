@@ -73,11 +73,13 @@ a{
     /* background-color: red; */
     justify-content: space-around;
     gap: 10px;
+   
 }
 #base-info-img #typing-img{
     opacity: 0.5;
     width: 600px;
     height: 500px;
+     
 }
 
 #giffer-default{
@@ -259,6 +261,8 @@ a{
     border-color: gray;
     padding: 10px;
     transition: all 2ms ease;
+    border: 1px solid black;
+    box-shadow: 5px 5px 5px black;
 }
 
 .skill-icon-container:hover{
